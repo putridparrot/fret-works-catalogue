@@ -1,7 +1,7 @@
 {
   "format": "fret-works-catalogue",
   "version": 1,
-  "revision": 12,
+  "revision": 13,
   "families": [
     {
       "id": 1,
@@ -94,6 +94,16 @@
           "radius": "14 in",
           "note": "The 12-string has a 1.78″ nut.",
           "source": "Danelectro's Stock '59 spec as given by retailers"
+        },
+        {
+          "id": 155,
+          "name": "Epiphone Casino",
+          "frets": 22,
+          "scale": "24.75 in",
+          "nutWidth": 43,
+          "radius": "12 in",
+          "note": "A thinline hollowbody. Gibson list the nut as 42.85 mm on some finishes; the USA Casino differs slightly.",
+          "source": "Epiphone Casino (gibson.com)"
         },
         {
           "id": 110,
@@ -245,6 +255,17 @@
           "note": "Gibson quote 24.75″, but many measure nearer 24 5/8″ (625 mm) or 24 9/16″ (624 mm), by year."
         },
         {
+          "id": 156,
+          "name": "Gibson J-45 Standard",
+          "frets": 20,
+          "scale": "24.75 in",
+          "nutWidth": 43.82,
+          "radius": "12 in",
+          "stringSet": "Acoustic 12–53",
+          "note": "The 60s J-45 Original has a narrower 42.84 mm nut.",
+          "source": "Gibson J-45 Standard (gibson.com)"
+        },
+        {
           "id": 22,
           "name": "Gibson Les Paul",
           "frets": 22,
@@ -344,6 +365,17 @@
           "nutWidth": "1.6875 in",
           "radius": "12 in - 16 in",
           "source": "Jackson's Pro Soloist SL2 spec as given by retailers"
+        },
+        {
+          "id": 157,
+          "name": "Martin D-28",
+          "frets": 20,
+          "scale": "25.4 in",
+          "nutWidth": "1.75 in",
+          "twelfthFretWidth": "2.125 in",
+          "stringSet": "Acoustic 12–53",
+          "note": "14 frets clear of the body. Martin don't publish a board radius here (the 16″ figure listed is the saddle's).",
+          "source": "Martin's spec as given by Musician's Friend"
         },
         {
           "id": 57,
@@ -545,6 +577,17 @@
           "twelfthFretWidth": 51.4,
           "radius": 350,
           "source": "Yamaha Pacifica 112V"
+        },
+        {
+          "id": 162,
+          "name": "Yamaha Revstar Element RSE20",
+          "frets": 22,
+          "scale": "24.75 in",
+          "nutWidth": 41.9,
+          "twelfthFretWidth": 52,
+          "radius": "12 in",
+          "note": "zZounds give 56.8 mm at the 12th fret against Yamaha's 52.",
+          "source": "Yamaha's spec table (shop.sg.yamaha.com)"
         }
       ]
     },
@@ -633,6 +676,15 @@
           "source": "Fender Player Mustang Bass PJ"
         },
         {
+          "id": 158,
+          "name": "Fender Player Jaguar Bass",
+          "frets": 20,
+          "scale": "34 in",
+          "nutWidth": 38.1,
+          "radius": "9.5 in",
+          "source": "Fender Player Jaguar Bass (fender.com)"
+        },
+        {
           "id": 29,
           "name": "Fender Precision",
           "frets": 20,
@@ -667,6 +719,16 @@
           "strings": 5,
           "nutWidth": 47,
           "note": "Nuts run from about 45 to 47 mm across years and versions."
+        },
+        {
+          "id": 159,
+          "name": "G&L CLF Research L-2000",
+          "frets": 21,
+          "scale": "34 in",
+          "nutWidth": "1.625 in",
+          "radius": "9.5 in",
+          "note": "The Tribute L-2000 is listed with a 12″ radius and 1.75″ nut, and the Fullerton Deluxe with 20 frets and a 1.77″ nut.",
+          "source": "G&L's spec as given by retailers (Musician's Friend, Guitar Center)"
         },
         {
           "id": 61,
@@ -721,6 +783,15 @@
           "frets": 24,
           "scale": 436,
           "strings": 4
+        },
+        {
+          "id": 160,
+          "name": "Music Man Bongo 4",
+          "frets": 24,
+          "scale": "34 in",
+          "nutWidth": 41.3,
+          "radius": "11 in",
+          "source": "Ernie Ball Music Man Bongo 4 (music-man.com)"
         },
         {
           "id": 81,
@@ -790,6 +861,16 @@
           "source": "Spector's spec as given by retailers"
         },
         {
+          "id": 161,
+          "name": "Squier Classic Vibe Jaguar Bass",
+          "frets": 20,
+          "scale": "32 in",
+          "nutWidth": 38.1,
+          "radius": "9.5 in",
+          "note": "A medium-scale bass, unlike the 34″ Fender Player Jaguar Bass.",
+          "source": "Squier Classic Vibe Jaguar Bass (fender.com)"
+        },
+        {
           "id": 66,
           "name": "Status S2",
           "frets": 24,
@@ -840,6 +921,16 @@
           "twelfthFretWidth": 56.4,
           "radius": 250,
           "source": "Yamaha BB434"
+        },
+        {
+          "id": 163,
+          "name": "Yamaha TRBX304",
+          "frets": 24,
+          "scale": "34 in",
+          "nutWidth": 38,
+          "radius": 250,
+          "note": "The 5-string TRBX305 has a much flatter board.",
+          "source": "Yamaha TRBX spec (yamaha.com) and its 2013 catalogue"
         }
       ]
     },
