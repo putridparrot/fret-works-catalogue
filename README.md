@@ -22,7 +22,7 @@ refuses a catalogue that has lost a model). A new model
 takes the next unused number.
 
 Changes come in by pull request. If you've already corrected or added models in the app (**Edit model** on the bench),
-**Export** on the Instruments page saves them as a catalogue file in this same format, ready to merge into
+**Export** on the Catalogue page saves them as a catalogue file in this same format, ready to merge into
 `catalogue.json`.
 
 ## Lengths
