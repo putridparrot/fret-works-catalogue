@@ -1,7 +1,7 @@
 {
   "format": "fret-works-catalogue",
   "version": 1,
-  "revision": 5,
+  "revision": 6,
   "families": [
     {
       "id": 1,
@@ -894,6 +894,38 @@
           "source": "Eastman's spec as given by retailers"
         },
         {
+          "id": 117,
+          "name": "Eastman MDA315 (mandola)",
+          "frets": 23,
+          "scale": "16 in",
+          "nutWidth": "1.34375 in",
+          "radius": "12 in",
+          "stringSet": "Mandola 15–52",
+          "source": "Eastman's spec as given by retailers"
+        },
+        {
+          "id": 118,
+          "name": "Eastman MDC805 (mandocello)",
+          "frets": 22,
+          "scale": "25 in",
+          "nutWidth": "1.75 in",
+          "radius": "12 in",
+          "stringSet": "Mandocello 22–74",
+          "note": "Some years were made with a 15″ radius.",
+          "source": "Eastman's spec as given by retailers (12th Fret, Music Zoo)"
+        },
+        {
+          "id": 119,
+          "name": "Eastman MDO305 (octave mandolin)",
+          "frets": 22,
+          "scale": "21 in",
+          "nutWidth": "1.375 in",
+          "radius": "12 in",
+          "stringSet": "Octave mandolin 12–46",
+          "note": "Some listings give a 1 7/16″ nut.",
+          "source": "Eastman's spec as given by retailers (12th Fret, Gryphon); frets from Elderly"
+        },
+        {
           "id": 100,
           "name": "Gibson 1923 F-5 Master Model Reissue",
           "frets": 29,
@@ -931,6 +963,16 @@
           "nutWidth": "1.125 in",
           "note": "Some retailers list a 13 3/4″ scale; Loar describe 13 29/32″.",
           "source": "The Loar Performer LM-520-VS, as retailers give it"
+        },
+        {
+          "id": 120,
+          "name": "Trinity College TM-375 (Irish bouzouki)",
+          "frets": 24,
+          "scale": "26.25 in",
+          "nutWidth": "1.25 in",
+          "stringSet": "Irish bouzouki 11–40",
+          "note": "Listings give scales from 26″ to 26 3/4″.",
+          "source": "Trinity College's spec as given by retailers (Long & McQuade, Eagle Music)"
         }
       ]
     },
