@@ -1,7 +1,7 @@
 {
   "format": "fret-works-catalogue",
   "version": 1,
-  "revision": 7,
+  "revision": 8,
   "families": [
     {
       "id": 1,
@@ -1142,6 +1142,7 @@
           "nutWidth": 38,
           "nutSpread": 27.09,
           "bridgeSpread": "1.5 in",
+          "stringSet": "Baritone 28–35 (DGBE)",
           "note": "Scale varies by maker within a size (this is the shortest common one); nuts are usually 35–38 mm. Baritone nuts are usually 38 mm (Kala, Ortega, Makala)."
         },
         {
@@ -1168,6 +1169,18 @@
           "scale": "13.625 in",
           "nutWidth": "1.375 in",
           "source": "Kala's spec as given by retailers (Guitar Center, Musician's Friend)"
+        },
+        {
+          "id": 128,
+          "name": "Kala KA-B",
+          "frets": 18,
+          "scale": "20.06 in",
+          "nutWidth": "1.5 in",
+          "nutSpread": 27.09,
+          "bridgeSpread": "1.5 in",
+          "stringSet": "Baritone 28–35 (DGBE)",
+          "note": "A baritone, tuned DGBE like a guitar's top four strings. Kala give a 20.06″ scale; some retailers give 20.25″.",
+          "source": "Kala's spec as given by retailers (Thomann, B&H, Long & McQuade); spreads measured by The Ukulele Site; strings are D'Addario's EJ53B"
         },
         {
           "id": 91,
@@ -1256,6 +1269,38 @@
           "twelfthFretWidth": 43.66,
           "bridgeSpread": 41.28,
           "note": "Scale varies by maker within a size (this is the shortest common one); nuts are usually 35–38 mm. Widths are Martin's T1K."
+        },
+        {
+          "id": 129,
+          "name": "Thomann Brazilian Cavaquinho Standard",
+          "frets": 16,
+          "scale": 343,
+          "nutWidth": 36,
+          "stringSet": "Cavaquinho 11–28 (DGBD)",
+          "note": "A Brazilian cavaquinho, strung with steel and tuned DGBD. Thomann give the nut as about 3.6 cm; Rozini's cavaquinhos have a 340 mm scale and a 30 mm nut.",
+          "source": "Thomann's listing; strings are D'Addario's EJ93"
+        },
+        {
+          "id": 130,
+          "name": "Thomann Charango Soprano Standard",
+          "frets": 18,
+          "scale": 384,
+          "nutWidth": 49,
+          "twelfthFretWidth": 53.5,
+          "strings": 10,
+          "stringSet": "Charango 16–29 (GCEAE)",
+          "note": "Ten strings in five pairs, tuned GCEAE with the E pair an octave apart.",
+          "source": "Thomann's listing; strings are Aquila's Nylgut 2CH"
+        },
+        {
+          "id": 131,
+          "name": "Thomann Cuatro Venezolano Standard",
+          "frets": 14,
+          "scale": 485,
+          "nutWidth": 43,
+          "stringSet": "Cuatro 20–32 (ADF#B)",
+          "note": "Re-entrant, tuned ADF♯B with the B below the F♯. Reviewers say traditional cuatros run 54–58 cm and call this the traditional 14-fret model; Thomann give the scale and nut as approximate. Cordoba's Cuatro has a 20.5″ (521 mm) scale.",
+          "source": "Thomann's listing and its reviews; strings are Aquila's Nylgut 4CH"
         }
       ]
     }
