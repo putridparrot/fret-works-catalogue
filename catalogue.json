@@ -1,7 +1,7 @@
 {
   "format": "fret-works-catalogue",
   "version": 1,
-  "revision": 11,
+  "revision": 12,
   "families": [
     {
       "id": 1,
@@ -63,6 +63,16 @@
           "stringSet": "Classical hard tension",
           "note": "A half-size classical, 12 frets to the body. Cordoba list EADGBE and Savarez high-tension strings; retailers give a 47 mm nut and say it can be tuned up a minor third. Traditional requintos sit a fourth above the guitar (ADGCEA).",
           "source": "Cordoba Requinto (cordobaguitars.com)"
+        },
+        {
+          "id": 153,
+          "name": "Cuntz CWB Weissenborn",
+          "frets": 17,
+          "scale": 630,
+          "nutWidth": 50,
+          "stringSet": "Weissenborn 15–60 (open D)",
+          "note": "A 1920s-style hollow-neck lap slide guitar. Its 17 frets are wooden markers flush with the board: the strings never touch them, so place them as frets but leave them unslotted.",
+          "source": "Cuntz CWB Weissenborn (Thomann); strings are John Pearse's 3160"
         },
         {
           "id": 127,
@@ -267,6 +277,16 @@
           "nutSpread": 35.87,
           "bridgeSpread": 51.56,
           "note": "Gibson quote 24.75″, but many measure nearer 24 5/8″ (625 mm) or 24 9/16″ (624 mm), by year."
+        },
+        {
+          "id": 154,
+          "name": "Gold Tone SM-Weissenborn+",
+          "frets": 18,
+          "scale": "24.75 in",
+          "nutWidth": "1.9375 in",
+          "stringSet": "Weissenborn 15–60 (open D)",
+          "note": "A hollow-neck lap slide guitar with maple fret markers flush with the board. One listing gives a 25″ scale; a used SM-Weissenborn measured a 2″ nut. The GT-Weissenborn has the same scale and nut.",
+          "source": "Gold Tone's spec as given by retailers (Sweetwater, Gryphon Strings); strings are John Pearse's 3160"
         },
         {
           "id": 75,
@@ -1114,6 +1134,16 @@
           "stringSet": "Medium 11–40",
           "note": "A mandolin neck on an 11″ banjo pot, tuned GDAE in pairs. Gold Tone string it .011–.040 with a .016 A; Elderly give the scale as 13 11/16″.",
           "source": "Gold Tone's spec as given by retailers (Guitar Center, Long & McQuade, Reverb)"
+        },
+        {
+          "id": 152,
+          "name": "Greek bouzouki (tetrachordo)",
+          "frets": 27,
+          "scale": 670,
+          "nutWidth": 33,
+          "stringSet": "Greek bouzouki 10–28 (CFAD)",
+          "note": "Four courses tuned CFAD, the C and F each with an octave string. Matsikas give the scale and nut as approximate and no fret count; most bouzoukis have 27. Matsikas warn against strings heavier than .010 or .011 on top.",
+          "source": "Scale and nut: Matsikas BZ8-460 and BZ8-212T (Thomann); frets: Wikipedia (Bouzouki); strings: D'Addario EJ97"
         },
         {
           "id": 137,
