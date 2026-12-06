@@ -14,8 +14,11 @@ guess. When a figure is missing, the app uses the usual one for that kind of ins
 2. Add or change the model in `catalogue.json`, giving lengths in the units the maker quotes them in.
 3. Say where the figures come from in `source` (or in the family's `sources` if they apply to many models).
 4. Leave out anything you can't source. A missing figure is shown as typical; a wrong one is trusted.
+5. Raise the file's `revision` by one. Fret-works checks this repo once a day and takes up a copy with a higher
+   revision than the one it has, so this is how a change reaches everyone using the app.
 
-**Never change or reuse a model's `id`.** Builders' saved progress, notes and shared links all point to it. A new model
+**Never change, reuse or remove a model's `id`.** Builders' saved progress, notes and shared links all point to it (the app
+refuses a catalogue that has lost a model). A new model
 takes the next unused number.
 
 Changes come in by pull request. If you've already corrected or added models in the app (**Edit model** on the bench),

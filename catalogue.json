@@ -1,6 +1,7 @@
 {
   "format": "fret-works-catalogue",
   "version": 1,
+  "revision": 1,
   "families": [
     {
       "id": 1,
