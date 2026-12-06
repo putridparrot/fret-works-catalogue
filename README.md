@@ -27,13 +27,30 @@ Changes come in by pull request. If you've already corrected or added models in 
 
 ## Lengths
 
-A plain number is millimetres. Text can name its unit:
+A plain number is millimetres (unless the model declares other units, below). Text can name its unit:
 
 | Written | Means |
 | --- | --- |
 | `43.05` or `"43.05 mm"` | 43.05 mm |
 | `"25.5 in"` | 25½ inches (647.7 mm) |
 | `"1 11/16 in"` | 1 11/16 inches (42.8625 mm) |
+
+### The maker's units
+
+A family or a model can say which units its maker quotes with `"units": "in"` or `"units": "mm"` (a model's own wins
+over its family's). There, a plain number is in those units, so an inch-quoting maker needn't repeat `in`:
+
+```json
+{ "id": 80, "name": "Martin D-28", "units": "in", "frets": 20, "scale": 25.4, "nutWidth": "1 11/16", "radius": 16 }
+```
+
+Text that names a unit always means that unit, whatever the model's units (`"bridgeSpread": "54 mm"` in an inch model).
+Without `units`, a plain number is millimetres, and the app takes the maker's units from how the scale is written.
+The app shows a model's figures as its maker quotes them (a nut of 1 11/16″, with millimetres alongside) whichever units
+it's set to.
+
+A file that uses `units` must say `"version": 2`: older copies of Fret-works would read its plain numbers as
+millimetres, and they leave a newer version alone.
 
 ## A model
 
@@ -55,6 +72,7 @@ A plain number is millimetres. Text can name its unit:
 | --- | --- | --- |
 | `id` | yes | Unique across the whole catalogue, and never changed or reused. |
 | `name` | yes | Unique within its family. |
+| `units` | | `in` or `mm`: the units the maker quotes, in which plain numbers are read. |
 | `frets` | yes | 1 to 36. |
 | `scale` | one scale or both fanned scales | Nut to saddle, for a single-scale model. |
 | `bassScale`, `trebleScale` | | The two outer strings' scales on a multi-scale (fanned) model; the bass is the longer. |
