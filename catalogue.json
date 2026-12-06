@@ -1,0 +1,735 @@
+{
+  "format": "fret-works-catalogue",
+  "version": 1,
+  "families": [
+    {
+      "id": 1,
+      "name": "Guitar",
+      "sources": [
+        "String spreads are outer string centres.",
+        "Bridges: Fender's own parts (American Vintage Strat 2.220″, American Pro Strat and Jaguar/Jazzmaster 2 1/16″, Mustang 55 mm), StewMac's vintage Tele bridge (2 1/8″) and Gibson ABR-1 (2 1/32″), Martin's Modern Belly bridge (2 5/32″), Taylor support (GS Mini 2 3/16″, 1 7/16″ at the nut), PRS-style trems (2 1/16″), Gibson owners (J-45 2 1/8″) and an Alhambra classical (58 mm).",
+        "Nuts are replacement nuts made to fit: Fender 35.56 mm, Gibson 35.87 mm (Graph Tech PQL-6010) and Martin 1 3/4″ 36.02 mm (Graph Tech PQ-M644)."
+      ],
+      "models": [
+        {
+          "id": 2,
+          "name": "Classical Long",
+          "frets": 20,
+          "scale": 660,
+          "nutWidth": 51,
+          "radius": "flat",
+          "bridgeSpread": 58,
+          "stringSet": "Classical normal tension"
+        },
+        {
+          "id": 1,
+          "name": "Classical Short",
+          "frets": 20,
+          "scale": 650,
+          "nutWidth": 50,
+          "radius": "flat",
+          "bridgeSpread": 58,
+          "stringSet": "Classical normal tension"
+        },
+        {
+          "id": 10,
+          "name": "Fender Baritone Telecaster",
+          "frets": 24,
+          "scale": "30.1562 in",
+          "nutWidth": 41.3,
+          "stringSet": "Baritone 14–68",
+          "source": "Fender quote a 30.1562″ scale; the strings are a typical baritone set, not Fender's own"
+        },
+        {
+          "id": 8,
+          "name": "Fender Duosonic",
+          "frets": 19,
+          "scale": "22.5 in",
+          "nutWidth": 42
+        },
+        {
+          "id": 7,
+          "name": "Fender Jaguar",
+          "frets": 22,
+          "scale": "24 in",
+          "nutWidth": 41.3,
+          "bridgeSpread": 52.37
+        },
+        {
+          "id": 55,
+          "name": "Fender Jazzmaster",
+          "frets": 21,
+          "scale": "25.5 in",
+          "nutWidth": 42.8,
+          "bridgeSpread": 52.37
+        },
+        {
+          "id": 9,
+          "name": "Fender Mustang",
+          "frets": 19,
+          "scale": "22.5 in",
+          "nutWidth": 42,
+          "bridgeSpread": 55
+        },
+        {
+          "id": 5,
+          "name": "Fender Stratocaster Modern (22 Fret)",
+          "frets": 22,
+          "scale": "25.5 in",
+          "nutWidth": 42.8,
+          "radius": "9.5 in",
+          "bridgeSpread": 52.37,
+          "source": "Fender American Professional II"
+        },
+        {
+          "id": 3,
+          "name": "Fender Stratocaster Vintage (21 Fret)",
+          "frets": 21,
+          "scale": "25.5 in",
+          "nutWidth": "1.65 in",
+          "radius": "7.25 in",
+          "nutSpread": "1.4 in",
+          "bridgeSpread": 56.39,
+          "source": "Fender American Vintage II '57"
+        },
+        {
+          "id": 6,
+          "name": "Fender Telecaster Modern (22 Fret)",
+          "frets": 22,
+          "scale": "25.5 in",
+          "nutWidth": "1.65 in",
+          "radius": "9.5 in",
+          "nutSpread": "1.4 in",
+          "note": "Current American Professional II Teles are 1.685″ (42.8 mm) at the nut."
+        },
+        {
+          "id": 4,
+          "name": "Fender Telecaster Vintage (21 Fret)",
+          "frets": 21,
+          "scale": "25.5 in",
+          "nutWidth": "1.65 in",
+          "radius": "7.25 in",
+          "nutSpread": "1.4 in",
+          "bridgeSpread": 53.98
+        },
+        {
+          "id": 11,
+          "name": "Gibson Byrdland",
+          "frets": 22,
+          "scale": "23.5 in",
+          "nutWidth": 43
+        },
+        {
+          "id": 24,
+          "name": "Gibson ES-225",
+          "frets": 20,
+          "scale": "24.75 in",
+          "nutWidth": 42.8,
+          "radius": "12 in",
+          "nutSpread": 35.87,
+          "note": "Gibson quote 24.75″, but many measure nearer 24 5/8″ (625 mm) or 24 9/16″ (624 mm), by year.",
+          "source": "Gibson's 1957 ES-225TD spec"
+        },
+        {
+          "id": 63,
+          "name": "Gibson Explorer",
+          "frets": 22,
+          "scale": "24.75 in",
+          "nutWidth": 43.05,
+          "radius": "12 in",
+          "nutSpread": 35.87,
+          "bridgeSpread": 51.56,
+          "note": "Gibson quote 24.75″, but many measure nearer 24 5/8″ (625 mm) or 24 9/16″ (624 mm), by year."
+        },
+        {
+          "id": 23,
+          "name": "Gibson Flying V",
+          "frets": 22,
+          "scale": "24.75 in",
+          "nutWidth": 42.85,
+          "radius": "12 in",
+          "nutSpread": 35.87,
+          "bridgeSpread": 51.56,
+          "note": "Gibson quote 24.75″, but many measure nearer 24 5/8″ (625 mm) or 24 9/16″ (624 mm), by year."
+        },
+        {
+          "id": 22,
+          "name": "Gibson Les Paul",
+          "frets": 22,
+          "scale": "24.75 in",
+          "nutWidth": 43.05,
+          "endWidth": 57.4,
+          "radius": "12 in",
+          "nutSpread": 35.87,
+          "bridgeSpread": 51.56,
+          "note": "Gibson quote 24.75″, but many measure nearer 24 5/8″ (625 mm) or 24 9/16″ (624 mm), by year."
+        },
+        {
+          "id": 12,
+          "name": "Gibson Long Scale (Acoustics)",
+          "frets": 20,
+          "scale": "25.3 in",
+          "nutWidth": 43.82,
+          "bridgeSpread": 53.98,
+          "note": "Nut is 1.725″ on current models; 1950s–60s ones and the 60s J-45 Original are 1 11/16″ (42.9 mm).",
+          "source": "Gibson J-45"
+        },
+        {
+          "id": 21,
+          "name": "Gibson SG",
+          "frets": 22,
+          "scale": "24.75 in",
+          "nutWidth": 42.85,
+          "endWidth": 57.4,
+          "radius": "12 in",
+          "nutSpread": 35.87,
+          "bridgeSpread": 51.56,
+          "note": "Gibson quote 24.75″, but many measure nearer 24 5/8″ (625 mm) or 24 9/16″ (624 mm), by year."
+        },
+        {
+          "id": 13,
+          "name": "Guild Acoustics (25 5/8\")",
+          "frets": 20,
+          "scale": "25.625 in"
+        },
+        {
+          "id": 14,
+          "name": "Guild Electrics (24 3/4\", 21 Fret)",
+          "frets": 21,
+          "scale": "24.75 in"
+        },
+        {
+          "id": 15,
+          "name": "Guild Electrics (24 3/4\", 22 Fret)",
+          "frets": 22,
+          "scale": "24.75 in"
+        },
+        {
+          "id": 58,
+          "name": "Ibanez JEM",
+          "frets": 24,
+          "scale": "25.5 in",
+          "nutWidth": 43,
+          "endWidth": 58,
+          "radius": 400,
+          "note": "Widths and radius are from Ibanez's JEM Jr (Wizard III neck); other JEMs may differ slightly."
+        },
+        {
+          "id": 57,
+          "name": "Martin LX1",
+          "frets": 20,
+          "scale": "23 in",
+          "nutWidth": 42.86
+        },
+        {
+          "id": 17,
+          "name": "Martin Short (24.9\")",
+          "frets": 20,
+          "scale": "24.84 in",
+          "nutWidth": "1.75 in",
+          "twelfthFretWidth": 53.98,
+          "nutSpread": 36.02,
+          "bridgeSpread": 54.76,
+          "note": "Nut is 1¾″ on current models; most built from 1939 to about 2017 are 1 11/16″ (42.9 mm).",
+          "source": "Martin 0, 00 and 000 sizes"
+        },
+        {
+          "id": 16,
+          "name": "Martin Standard (25.5\")",
+          "frets": 20,
+          "scale": "25.5 in",
+          "nutWidth": "1.75 in",
+          "twelfthFretWidth": 53.98,
+          "nutSpread": 36.02,
+          "bridgeSpread": 54.76,
+          "note": "Nut is 1¾″ on current models; most built from 1939 to about 2017 are 1 11/16″ (42.9 mm).",
+          "source": "Martin Dreadnought and OM sizes"
+        },
+        {
+          "id": 18,
+          "name": "National",
+          "frets": 20,
+          "scale": "25 in"
+        },
+        {
+          "id": 19,
+          "name": "Paul Reed Smith (22 Fret)",
+          "frets": 22,
+          "scale": "25 in",
+          "nutWidth": 43,
+          "radius": "10 in",
+          "bridgeSpread": 52.4
+        },
+        {
+          "id": 20,
+          "name": "Paul Reed Smith (24 Fret)",
+          "frets": 24,
+          "scale": "25 in",
+          "nutWidth": 43,
+          "radius": "10 in",
+          "bridgeSpread": 52.4
+        },
+        {
+          "id": 25,
+          "name": "Strandberg Boden 6",
+          "frets": 24,
+          "bassScale": "25.5 in",
+          "trebleScale": "25 in",
+          "neutralFret": 0,
+          "strings": 6,
+          "headless": true,
+          "nutWidth": 42
+        },
+        {
+          "id": 26,
+          "name": "Strandberg Boden 7",
+          "frets": 24,
+          "bassScale": "25.75 in",
+          "trebleScale": "25 in",
+          "neutralFret": 7,
+          "strings": 7,
+          "headless": true
+        },
+        {
+          "id": 28,
+          "name": "Strandberg Boden 8",
+          "frets": 24,
+          "bassScale": "28 in",
+          "trebleScale": "26.5 in",
+          "neutralFret": 7,
+          "strings": 8,
+          "headless": true
+        },
+        {
+          "id": 27,
+          "name": "Strandberg Boden CL7",
+          "frets": 24,
+          "bassScale": "26.25 in",
+          "trebleScale": "25.5 in",
+          "neutralFret": 9,
+          "strings": 7,
+          "headless": true
+        },
+        {
+          "id": 56,
+          "name": "Taylor GS Mini",
+          "frets": 20,
+          "scale": "23.5 in",
+          "nutWidth": 42.86,
+          "radius": "15 in",
+          "nutSpread": 36.51,
+          "bridgeSpread": 55.56
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Bass",
+      "sources": [
+        "Bridges: 19 mm a string on US Fenders (Leo Quan), 18 mm on Rickenbacker 4003 (Allparts), 14 mm on the Hofner (Bonedo's H500/1 review), 2 9/32″ on a 60s Thunderbird bridge, and 19 mm (4-string) or 18 mm on Dingwalls (retrofit bridges).",
+        "Nuts: 10.5 and 11.5 mm a string on American Pro Jazz and Precision (Guitar.com).",
+        "Dingwall's neutral (square) fret is the 7th, per owners and builders; Dingwall don't publish it."
+      ],
+      "models": [
+        {
+          "id": 34,
+          "name": "Alembic Stanley Clarke",
+          "frets": 24,
+          "scale": "30.74 in"
+        },
+        {
+          "id": 67,
+          "name": "Dingwall ABZ 4",
+          "frets": 24,
+          "bassScale": "36.25 in",
+          "trebleScale": "34 in",
+          "neutralFret": 7,
+          "strings": 4,
+          "nutWidth": 42,
+          "bridgeSpread": 57,
+          "note": "The 7th-fret neutral comes from owners and builders; Dingwall don't publish it."
+        },
+        {
+          "id": 68,
+          "name": "Dingwall ABZ 5",
+          "frets": 24,
+          "bassScale": "37 in",
+          "trebleScale": "34 in",
+          "neutralFret": 7,
+          "strings": 5,
+          "nutWidth": 45.5,
+          "bridgeSpread": 72,
+          "note": "The 7th-fret neutral comes from owners and builders; Dingwall don't publish it."
+        },
+        {
+          "id": 69,
+          "name": "Dingwall ABZ 6",
+          "frets": 24,
+          "bassScale": "37 in",
+          "trebleScale": "33.25 in",
+          "neutralFret": 7,
+          "strings": 6,
+          "nutWidth": 55,
+          "bridgeSpread": 90,
+          "note": "The 7th-fret neutral comes from owners and builders; Dingwall don't publish it."
+        },
+        {
+          "id": 73,
+          "name": "Dingwall Super J 5-string",
+          "frets": 22,
+          "bassScale": "35 in",
+          "trebleScale": "32 in",
+          "neutralFret": 7,
+          "strings": 5,
+          "nutWidth": 45.5,
+          "radius": "7.5 in - 25 in",
+          "bridgeSpread": 72,
+          "note": "Dingwall quote a 7.5″–25″ compound radius (7.25″–21″ on another of their pages). The 7th-fret neutral comes from owners and builders; Dingwall don't publish it."
+        },
+        {
+          "id": 71,
+          "name": "Fender Jazz",
+          "frets": 20,
+          "scale": "34 in",
+          "nutWidth": "1.5 in",
+          "radius": "9.5 in",
+          "nutSpread": 31.5,
+          "bridgeSpread": 57,
+          "note": "9.5″ radius on current models; vintage ones are 7.25″."
+        },
+        {
+          "id": 29,
+          "name": "Fender Precision",
+          "frets": 20,
+          "scale": "34 in",
+          "nutWidth": 41.3,
+          "radius": "9.5 in",
+          "nutSpread": 34.5,
+          "bridgeSpread": 57,
+          "note": "9.5″ radius on current models; vintage ones are 7.25″."
+        },
+        {
+          "id": 30,
+          "name": "Fender Short Scale",
+          "frets": 20,
+          "scale": "30 in",
+          "nutWidth": "1.5 in",
+          "radius": "9.5 in",
+          "source": "Fender Mustang Bass"
+        },
+        {
+          "id": 35,
+          "name": "Fodera Anthony Jackson Presentation",
+          "frets": 28,
+          "scale": "36 in",
+          "strings": 6
+        },
+        {
+          "id": 65,
+          "name": "Fodera Imperial MG",
+          "frets": 26,
+          "scale": "33 in",
+          "strings": 5,
+          "nutWidth": 47,
+          "note": "Nuts run from about 45 to 47 mm across years and versions."
+        },
+        {
+          "id": 61,
+          "name": "Gibson EB-3L",
+          "frets": 20,
+          "scale": "34 in",
+          "nutWidth": "1.5 in",
+          "note": "Nuts ran from 1.5″ (38.1 mm) to about 1 11/16″ (43 mm), by year; late-60s and 70s ones are the narrow ones.",
+          "source": "1969–72 necks"
+        },
+        {
+          "id": 60,
+          "name": "Gibson EB-3S",
+          "frets": 20,
+          "scale": "30.5 in",
+          "note": "Nuts ran from 1.5″ (38.1 mm) to about 1 11/16″ (43 mm), by year; late-60s and 70s ones are the narrow ones."
+        },
+        {
+          "id": 59,
+          "name": "Gibson Thunderbird",
+          "frets": 20,
+          "scale": "34 in",
+          "nutWidth": "1.5 in",
+          "endWidth": 58.93,
+          "radius": "12 in",
+          "bridgeSpread": 57.94,
+          "note": "Some recent ones have a 1.6″ (40.6 mm) nut."
+        },
+        {
+          "id": 64,
+          "name": "Hofner 5001/Violin Bass",
+          "frets": 20,
+          "scale": "30 in",
+          "nutWidth": 42,
+          "twelfthFretWidth": 48,
+          "bridgeSpread": 42,
+          "note": "Original 1960s ones are about 1 5/8″ (41.3 mm) at the nut."
+        },
+        {
+          "id": 72,
+          "name": "Mayones Cali 4",
+          "frets": 24,
+          "scale": 436,
+          "strings": 4
+        },
+        {
+          "id": 31,
+          "name": "Overwater P Series",
+          "frets": 20,
+          "scale": "34 in",
+          "note": "Made in 34″ and 35″ scales."
+        },
+        {
+          "id": 36,
+          "name": "Rickenbacker",
+          "frets": 20,
+          "scale": "33.25 in",
+          "nutWidth": 42.9,
+          "radius": "10 in",
+          "bridgeSpread": 54,
+          "note": "Nuts measure from about 41 to 43.25 mm, by year; older ones are listed with 7.25″–9.5″ radii.",
+          "source": "Rickenbacker 4003"
+        },
+        {
+          "id": 66,
+          "name": "Status S2",
+          "frets": 24,
+          "scale": "34 in",
+          "headless": true,
+          "nutWidth": 42,
+          "note": "Some bolt-on versions are wider at the nut (47–49 mm)."
+        },
+        {
+          "id": 32,
+          "name": "Wal Mk1",
+          "frets": 21,
+          "scale": "34 in",
+          "nutWidth": 42
+        },
+        {
+          "id": 33,
+          "name": "Wal Mk2",
+          "frets": 24,
+          "scale": "34 in",
+          "nutWidth": 42
+        },
+        {
+          "id": 70,
+          "name": "Wal Mk3",
+          "frets": 24,
+          "scale": "34 in",
+          "nutWidth": 42,
+          "note": "Wal don't publish specs; used ones are listed from 40 to 47 mm at the nut, by year and string count."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Banjo",
+      "sources": [
+        "5-string boards run from about 1 1/4″ at the nut to 1 15/16″ at the end; the fifth string starts at fret 5 (fret 8 on a long neck, which adds three frets). Tenors have four strings and a narrower board.",
+        "Spreads: 1 11/16″ from the first to the fifth string at the bridge (Deering and StewMac; Elderly for tenors), and 5/16″ between strings on Deering's 1 1/4″ nut (the Vega Long Neck and Vega are Deering-made)."
+      ],
+      "models": [
+        {
+          "id": 37,
+          "name": "Gibson (26 1/4\")",
+          "frets": 22,
+          "scale": "26.25 in",
+          "nutWidth": 30.5,
+          "endWidth": 49,
+          "radius": "flat",
+          "bridgeSpread": 42.86,
+          "shortStringFret": 5,
+          "note": "Gibson nuts run from 1 1/8″ to 1 1/4″ (29–32 mm) by year; the Earl Scruggs Standard is 30.5 mm."
+        },
+        {
+          "id": 38,
+          "name": "Long Neck (32 1/4\")",
+          "frets": 25,
+          "scale": "32.25 in",
+          "nutWidth": "1.25 in",
+          "endWidth": 49,
+          "nutSpread": 23.81,
+          "bridgeSpread": 42.86,
+          "shortStringFret": 8,
+          "note": "Deering's Vega Long Neck has a 1 1/4″ nut; 1960s Vega Pete Seeger models are nearer 1 1/8″ (29 mm)."
+        },
+        {
+          "id": 39,
+          "name": "Tenor (22 1/4\")",
+          "frets": 19,
+          "scale": "22.25 in",
+          "strings": 4,
+          "nutWidth": 28.6,
+          "endWidth": 41.3,
+          "bridgeSpread": 42.86
+        },
+        {
+          "id": 40,
+          "name": "Vega (27\")",
+          "frets": 22,
+          "scale": "27 in",
+          "nutWidth": 32,
+          "endWidth": 49,
+          "nutSpread": 23.81,
+          "bridgeSpread": 42.86,
+          "shortStringFret": 5
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Mandolin",
+      "sources": [
+        "Spreads: Graph Tech's pre-slotted 1 3/16″ mandolin nut (24.77 mm) and a 1921 Gibson A-2 measured at 1 9/16″ across the bridge (Jake Wildwood)."
+      ],
+      "models": [
+        {
+          "id": 42,
+          "name": "Gibson A Model",
+          "frets": 22,
+          "scale": "14.125 in",
+          "nutWidth": 27,
+          "radius": "flat",
+          "bridgeSpread": 39.69,
+          "note": "Vintage A models have flat boards and nuts around 1 1/16″ (27 mm)."
+        },
+        {
+          "id": 41,
+          "name": "Gibson F5",
+          "frets": 29,
+          "scale": "13.875 in",
+          "nutWidth": 30.16,
+          "radius": "14 in",
+          "nutSpread": 24.77,
+          "note": "Nuts range from 1 1/16″ to 1 3/16″ (27–30 mm) across reissues; the 1923 Master Model reissue has a flat board.",
+          "source": "Gibson F-5G"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Dulcimer",
+      "models": [
+        {
+          "id": 47,
+          "name": "Long (28\")",
+          "frets": 18,
+          "scale": "28 in",
+          "pattern": "diatonicPlus",
+          "note": "Boards are usually the same width all the way, 1 1/4″–1 1/2″ (32–38 mm) by maker; this uses 1 3/8″ (35 mm)."
+        },
+        {
+          "id": 48,
+          "name": "Long (30\")",
+          "frets": 18,
+          "scale": "30 in",
+          "pattern": "diatonicPlus",
+          "note": "Boards are usually the same width all the way, 1 1/4″–1 1/2″ (32–38 mm) by maker; this uses 1 3/8″ (35 mm)."
+        },
+        {
+          "id": 43,
+          "name": "Short (25\")",
+          "frets": 18,
+          "scale": "25 in",
+          "pattern": "diatonicPlus",
+          "note": "Boards are usually the same width all the way, 1 1/4″–1 1/2″ (32–38 mm) by maker; this uses 1 3/8″ (35 mm)."
+        },
+        {
+          "id": 44,
+          "name": "Short (26\")",
+          "frets": 18,
+          "scale": "26 in",
+          "pattern": "diatonicPlus",
+          "note": "Boards are usually the same width all the way, 1 1/4″–1 1/2″ (32–38 mm) by maker; this uses 1 3/8″ (35 mm)."
+        },
+        {
+          "id": 45,
+          "name": "Standard (26.5\")",
+          "frets": 18,
+          "scale": "26.5 in",
+          "pattern": "diatonicPlus",
+          "note": "Boards are usually the same width all the way, 1 1/4″–1 1/2″ (32–38 mm) by maker; this uses 1 3/8″ (35 mm)."
+        },
+        {
+          "id": 46,
+          "name": "Standard (27\")",
+          "frets": 18,
+          "scale": "27 in",
+          "pattern": "diatonicPlus",
+          "note": "Boards are usually the same width all the way, 1 1/4″–1 1/2″ (32–38 mm) by maker; this uses 1 3/8″ (35 mm)."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Ukulele",
+      "sources": [
+        "Ukulele scales are ranges; these use the shortest common length for each size.",
+        "Bridge spreads are Martin's (S1 and C1K 1 41/64″, T1K 1 5/8″); the baritone's are a Kala KA-B's, measured by The Ukulele Site."
+      ],
+      "models": [
+        {
+          "id": 53,
+          "name": "Baritone",
+          "frets": 19,
+          "scale": "20 in",
+          "nutWidth": 38,
+          "nutSpread": 27.09,
+          "bridgeSpread": "1.5 in",
+          "note": "Scale varies by maker within a size (this is the shortest common one); nuts are usually 35–38 mm. Baritone nuts are usually 38 mm (Kala, Ortega, Makala)."
+        },
+        {
+          "id": 51,
+          "name": "Concert",
+          "frets": 18,
+          "scale": "14 in",
+          "nutWidth": 35.72,
+          "twelfthFretWidth": 46.04,
+          "bridgeSpread": 41.67,
+          "note": "Scale varies by maker within a size (this is the shortest common one); nuts are usually 35–38 mm. Widths are Martin's C1K."
+        },
+        {
+          "id": 54,
+          "name": "Contrabass",
+          "frets": 19,
+          "scale": "20 in",
+          "note": "Scale varies by maker within a size (this is the shortest common one); nuts are usually 35–38 mm."
+        },
+        {
+          "id": 49,
+          "name": "Soprano",
+          "frets": 12,
+          "scale": 350,
+          "nutWidth": 35.72,
+          "twelfthFretWidth": 46.04,
+          "bridgeSpread": 41.67,
+          "note": "Scale varies by maker within a size (this is the shortest common one); nuts are usually 35–38 mm. Widths are Martin's S1."
+        },
+        {
+          "id": 50,
+          "name": "Standard",
+          "frets": 12,
+          "scale": "13 in",
+          "note": "Scale varies by maker within a size (this is the shortest common one); nuts are usually 35–38 mm."
+        },
+        {
+          "id": 52,
+          "name": "Tenor",
+          "frets": 18,
+          "scale": "16 in",
+          "nutWidth": 34.13,
+          "twelfthFretWidth": 43.66,
+          "bridgeSpread": 41.28,
+          "note": "Scale varies by maker within a size (this is the shortest common one); nuts are usually 35–38 mm. Widths are Martin's T1K."
+        }
+      ]
+    }
+  ]
+}
