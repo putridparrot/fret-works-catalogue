@@ -1,7 +1,7 @@
 {
   "format": "fret-works-catalogue",
   "version": 1,
-  "revision": 4,
+  "revision": 5,
   "families": [
     {
       "id": 1,
@@ -31,6 +31,36 @@
           "radius": "flat",
           "bridgeSpread": 58,
           "stringSet": "Classical normal tension"
+        },
+        {
+          "id": 108,
+          "name": "Cordoba C5",
+          "frets": 19,
+          "scale": 650,
+          "nutWidth": 52,
+          "radius": "flat",
+          "stringSet": "Classical normal tension",
+          "note": "Flat, as classical boards are; Cordoba don't quote a radius.",
+          "source": "Cordoba's spec as given by retailers"
+        },
+        {
+          "id": 109,
+          "name": "Danelectro '59",
+          "frets": 21,
+          "scale": "25 in",
+          "nutWidth": "1.65 in",
+          "radius": "14 in",
+          "note": "The 12-string has a 1.78″ nut.",
+          "source": "Danelectro's Stock '59 spec as given by retailers"
+        },
+        {
+          "id": 110,
+          "name": "Epiphone Les Paul Standard '60s",
+          "frets": 22,
+          "scale": "24.75 in",
+          "nutWidth": 43,
+          "radius": "12 in",
+          "source": "Epiphone Les Paul Standard '60s (Gibson's page)"
         },
         {
           "id": 74,
@@ -139,6 +169,16 @@
           "nutSpread": 35.87,
           "note": "Gibson quote 24.75″, but many measure nearer 24 5/8″ (625 mm) or 24 9/16″ (624 mm), by year.",
           "source": "Gibson's 1957 ES-225TD spec"
+        },
+        {
+          "id": 111,
+          "name": "Gibson ES-335",
+          "frets": 22,
+          "scale": "24.75 in",
+          "nutWidth": 43.05,
+          "endWidth": 57.4,
+          "radius": "12 in",
+          "source": "Gibson ES-335 (Vintage Burst)"
         },
         {
           "id": 63,
@@ -319,6 +359,16 @@
           "bridgeSpread": 52.4
         },
         {
+          "id": 112,
+          "name": "Schecter Hellraiser C-1",
+          "frets": 24,
+          "scale": 648,
+          "nutWidth": 42,
+          "radius": 355,
+          "note": "Floyd Rose versions have a 41.3 mm nut; the Hybrid C-1 has a 12″–16″ compound radius.",
+          "source": "Schecter's Hellraiser C-1 spec sheet"
+        },
+        {
           "id": 25,
           "name": "Strandberg Boden 6",
           "frets": 24,
@@ -378,6 +428,16 @@
           "radius": "15 in",
           "nutSpread": 36.51,
           "bridgeSpread": 55.56
+        },
+        {
+          "id": 113,
+          "name": "Yamaha FG800",
+          "frets": 20,
+          "scale": 650,
+          "nutWidth": 43,
+          "radius": 400,
+          "note": "The FG800J has a shorter 633.6 mm scale.",
+          "source": "Yamaha's spec as given by retailers (B&H, zZounds)"
         },
         {
           "id": 87,
@@ -465,6 +525,15 @@
           "nutSpread": 31.5,
           "bridgeSpread": 57,
           "note": "9.5″ radius on current models; vintage ones are 7.25″."
+        },
+        {
+          "id": 114,
+          "name": "Fender Mustang Bass PJ",
+          "frets": 19,
+          "scale": "30 in",
+          "nutWidth": "1.5 in",
+          "radius": "9.5 in",
+          "source": "Fender Player Mustang Bass PJ"
         },
         {
           "id": 29,
@@ -602,6 +671,26 @@
           "bridgeSpread": 54,
           "note": "Nuts measure from about 41 to 43.25 mm, by year; older ones are listed with 7.25″–9.5″ radii.",
           "source": "Rickenbacker 4003"
+        },
+        {
+          "id": 115,
+          "name": "Sire Marcus Miller V7",
+          "frets": 20,
+          "scale": "34 in",
+          "nutWidth": 38,
+          "radius": 241,
+          "note": "The 4-string; the 5-string has a 46 mm nut, and the V7 Vintage a 7.25″ radius.",
+          "source": "Sire's spec as given by retailers (Guitar Center, zZounds, Thomann)"
+        },
+        {
+          "id": 116,
+          "name": "Spector Icon NS-2",
+          "frets": 24,
+          "scale": "34 in",
+          "nutWidth": "1.62 in",
+          "radius": "15.75 in",
+          "note": "Older NS-2s have a 16″ radius and a 1.64″ nut.",
+          "source": "Spector's spec as given by retailers"
         },
         {
           "id": 66,
