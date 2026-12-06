@@ -101,3 +101,18 @@ family, model and field, e.g. `Guitar › Gibson SG: radius "12 ft" isn't a radi
 ```
 
 `sources` are notes on where the figures shared by the family's models come from.
+## Your own catalogue
+
+A luthier, a school or a builder can keep a catalogue of their own in this same format: their own repo with a
+`catalogue.json`, or just the file. In the app, **Catalogue › Other catalogues › Add a catalogue…** loads one from a link
+(a GitHub repo's page means its `catalogue.json` on `main`; a GitHub file page means that file) or from a file on disk,
+and uses it either **alongside** the shared catalogue or **instead of** it. The Catalogue page's **Export** writes the same
+format, so a builder's own models can be passed on this way.
+
+- Families are Fret-works' own: 1 Guitar, 2 Bass, 3 Banjo, 4 Mandolin, 5 Dulcimer, 6 Ukulele. A family the app doesn't know is left out, and
+  the app lists what it left out and why.
+- Model ids are your own, from 1 up and below 1,000,000. The app moves them into a range of their own so they never clash
+  with the shared catalogue's or another loaded catalogue's; the same rules apply, so never change or reuse one.
+- One loaded from a link is checked once a day, like the shared catalogue: raise `revision` to have a change taken up.
+  Sites other than GitHub may not let the app fetch from them; load the file instead.
+- Its models are shared as named boards with their figures, since whoever opens the link may not have the catalogue.
