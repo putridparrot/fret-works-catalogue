@@ -1,7 +1,7 @@
 {
   "format": "fret-works-catalogue",
   "version": 1,
-  "revision": 1,
+  "revision": 2,
   "families": [
     {
       "id": 1,
@@ -31,6 +31,15 @@
           "radius": "flat",
           "bridgeSpread": 58,
           "stringSet": "Classical normal tension"
+        },
+        {
+          "id": 74,
+          "name": "ESP LTD EC-1000",
+          "frets": 24,
+          "scale": "24.75 in",
+          "nutWidth": 42,
+          "radius": 350,
+          "source": "ESP's spec as given by retailers (Musician's Friend, zZounds): 24.75″ scale, 42 mm nut, 350 mm radius"
         },
         {
           "id": 10,
@@ -188,6 +197,16 @@
           "note": "Gibson quote 24.75″, but many measure nearer 24 5/8″ (625 mm) or 24 9/16″ (624 mm), by year."
         },
         {
+          "id": 75,
+          "name": "Gretsch G6120 Nashville",
+          "frets": 22,
+          "scale": "24.6 in",
+          "nutWidth": "1.6875 in",
+          "radius": "12 in",
+          "note": "Current Players Edition figures; vintage-style 6120s and the Eddie Cochran have a 9.5″ radius.",
+          "source": "Gretsch G6120TG Players Edition"
+        },
+        {
           "id": 13,
           "name": "Guild Acoustics (25 5/8\")",
           "frets": 20,
@@ -214,6 +233,25 @@
           "endWidth": 58,
           "radius": 400,
           "note": "Widths and radius are from Ibanez's JEM Jr (Wizard III neck); other JEMs may differ slightly."
+        },
+        {
+          "id": 76,
+          "name": "Ibanez RG550",
+          "frets": 24,
+          "scale": 648,
+          "nutWidth": 43,
+          "endWidth": 58,
+          "radius": 430,
+          "source": "Ibanez RG550 (Genesis Collection, Super Wizard neck)"
+        },
+        {
+          "id": 77,
+          "name": "Jackson Soloist SL2",
+          "frets": 24,
+          "scale": "25.5 in",
+          "nutWidth": "1.6875 in",
+          "radius": "12 in - 16 in",
+          "source": "Jackson's Pro Soloist SL2 spec as given by retailers"
         },
         {
           "id": 57,
@@ -245,6 +283,16 @@
           "bridgeSpread": 54.76,
           "note": "Nut is 1¾″ on current models; most built from 1939 to about 2017 are 1 11/16″ (42.9 mm).",
           "source": "Martin Dreadnought and OM sizes"
+        },
+        {
+          "id": 78,
+          "name": "Music Man Cutlass",
+          "frets": 22,
+          "scale": "25.5 in",
+          "nutWidth": "1.625 in",
+          "endWidth": "2.25 in",
+          "radius": "10 in",
+          "source": "Music Man Cutlass HSS (2017)"
         },
         {
           "id": 18,
@@ -312,6 +360,16 @@
           "headless": true
         },
         {
+          "id": 79,
+          "name": "Taylor 314ce",
+          "frets": 20,
+          "scale": "25.5 in",
+          "nutWidth": "1.75 in",
+          "radius": "15 in",
+          "note": "Some 314ce versions have a 1 11/16″ nut.",
+          "source": "Taylor's spec as given by retailers"
+        },
+        {
           "id": 56,
           "name": "Taylor GS Mini",
           "frets": 20,
@@ -320,6 +378,16 @@
           "radius": "15 in",
           "nutSpread": 36.51,
           "bridgeSpread": 55.56
+        },
+        {
+          "id": 87,
+          "name": "Yamaha Pacifica 112V",
+          "frets": 22,
+          "scale": "25.5 in",
+          "nutWidth": 41,
+          "twelfthFretWidth": 51.4,
+          "radius": 350,
+          "source": "Yamaha Pacifica 112V"
         }
       ]
     },
@@ -472,11 +540,50 @@
           "note": "Original 1960s ones are about 1 5/8″ (41.3 mm) at the nut."
         },
         {
+          "id": 80,
+          "name": "Ibanez SR500E",
+          "frets": 24,
+          "scale": 864,
+          "nutWidth": 38,
+          "endWidth": 62,
+          "radius": 305,
+          "source": "Ibanez SR500 spec, as given by retailers for the SR500E"
+        },
+        {
           "id": 72,
           "name": "Mayones Cali 4",
           "frets": 24,
           "scale": 436,
           "strings": 4
+        },
+        {
+          "id": 81,
+          "name": "Music Man StingRay",
+          "frets": 22,
+          "scale": "34 in",
+          "nutWidth": "1.6875 in",
+          "radius": "11 in",
+          "note": "The StingRay Special; the Classic StingRay has a 1 5/8″ nut, 21 frets and a 7.5″ radius.",
+          "source": "Music Man StingRay Special"
+        },
+        {
+          "id": 82,
+          "name": "Music Man StingRay 5",
+          "frets": 22,
+          "scale": "34 in",
+          "strings": 5,
+          "nutWidth": "1.75 in",
+          "radius": "11 in",
+          "source": "Music Man StingRay 5"
+        },
+        {
+          "id": 83,
+          "name": "Music Man StingRay Short Scale",
+          "frets": 22,
+          "scale": "30 in",
+          "nutWidth": "1.5 in",
+          "radius": "11 in",
+          "source": "Music Man's spec as given by Musician's Friend"
         },
         {
           "id": 31,
@@ -526,6 +633,27 @@
           "scale": "34 in",
           "nutWidth": 42,
           "note": "Wal don't publish specs; used ones are listed from 40 to 47 mm at the nut, by year and string count."
+        },
+        {
+          "id": 88,
+          "name": "Warwick RockBass Corvette $$",
+          "frets": 24,
+          "scale": "34 in",
+          "nutWidth": 38.5,
+          "radius": 508,
+          "bridgeSpread": 57,
+          "note": "The 4-string; its strings are 19 mm apart at the bridge.",
+          "source": "Warwick's spec as given by Thomann"
+        },
+        {
+          "id": 89,
+          "name": "Yamaha BB434",
+          "frets": 21,
+          "scale": "34 in",
+          "nutWidth": 40,
+          "twelfthFretWidth": 56.4,
+          "radius": 250,
+          "source": "Yamaha BB434"
         }
       ]
     },
@@ -537,6 +665,24 @@
         "Spreads: 1 11/16″ from the first to the fifth string at the bridge (Deering and StewMac; Elderly for tenors), and 5/16″ between strings on Deering's 1 1/4″ nut (the Vega Long Neck and Vega are Deering-made)."
       ],
       "models": [
+        {
+          "id": 84,
+          "name": "Deering Goodtime",
+          "frets": 22,
+          "scale": "26.25 in",
+          "nutWidth": "1.25 in",
+          "shortStringFret": 5,
+          "source": "Deering Goodtime Special"
+        },
+        {
+          "id": 85,
+          "name": "Deering Goodtime 2 Tenor (19 Fret)",
+          "frets": 19,
+          "scale": "23 in",
+          "strings": 4,
+          "nutWidth": "1.25 in",
+          "source": "Deering's spec as given by retailers"
+        },
         {
           "id": 37,
           "name": "Gibson (26 1/4\")",
@@ -591,6 +737,16 @@
         "Spreads: Graph Tech's pre-slotted 1 3/16″ mandolin nut (24.77 mm) and a 1921 Gibson A-2 measured at 1 9/16″ across the bridge (Jake Wildwood)."
       ],
       "models": [
+        {
+          "id": 86,
+          "name": "Eastman MD305",
+          "frets": 23,
+          "scale": "13.875 in",
+          "nutWidth": "1.09375 in",
+          "radius": "12 in",
+          "note": "The wide-neck MD305 has a 1 3/16″ (30.2 mm) nut.",
+          "source": "Eastman's spec as given by retailers"
+        },
         {
           "id": 42,
           "name": "Gibson A Model",
