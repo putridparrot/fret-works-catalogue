@@ -1,7 +1,7 @@
 {
   "format": "fret-works-catalogue",
   "version": 1,
-  "revision": 6,
+  "revision": 7,
   "families": [
     {
       "id": 1,
@@ -12,6 +12,17 @@
         "Nuts are replacement nuts made to fit: Fender 35.56 mm, Gibson 35.87 mm (Graph Tech PQL-6010) and Martin 1 3/4″ 36.02 mm (Graph Tech PQ-M644)."
       ],
       "models": [
+        {
+          "id": 122,
+          "name": "Blueridge BR-40T",
+          "frets": 20,
+          "scale": "22.9 in",
+          "nutWidth": 32.15,
+          "strings": 4,
+          "stringSet": "Tenor 10–30 (CGDA)",
+          "note": "A tenor guitar, tuned CGDA or, Chicago style, DGBE. Retailers give the nut as 1 17/64″, 1.2656″ or 1 9/32″, and one lists 22 frets against the usual 20 (14 clear of the body).",
+          "source": "Blueridge's spec as given by retailers (Guitar Center, Musician's Friend, Denver Folklore)"
+        },
         {
           "id": 2,
           "name": "Classical Long",
@@ -42,6 +53,27 @@
           "stringSet": "Classical normal tension",
           "note": "Flat, as classical boards are; Cordoba don't quote a radius.",
           "source": "Cordoba's spec as given by retailers"
+        },
+        {
+          "id": 124,
+          "name": "Cordoba Requinto 580",
+          "frets": 19,
+          "scale": 580,
+          "nutWidth": 48,
+          "stringSet": "Classical hard tension",
+          "note": "A half-size classical, 12 frets to the body. Cordoba list EADGBE and Savarez high-tension strings; retailers give a 47 mm nut and say it can be tuned up a minor third. Traditional requintos sit a fourth above the guitar (ADGCEA).",
+          "source": "Cordoba Requinto (cordobaguitars.com)"
+        },
+        {
+          "id": 127,
+          "name": "Danelectro '56 Baritone",
+          "frets": 24,
+          "scale": "29.75 in",
+          "nutWidth": "1.64 in",
+          "radius": "14 in",
+          "stringSet": "Baritone 13–62",
+          "note": "The Dano '63 Baritone has the same scale with 22 frets and a 1.65″ nut.",
+          "source": "Danelectro's spec as given by retailers (zZounds, American Musical); the strings are a typical baritone set, not Danelectro's own"
         },
         {
           "id": 109,
@@ -301,6 +333,18 @@
           "nutWidth": 42.86
         },
         {
+          "id": 121,
+          "name": "Martin LXM Tenor",
+          "frets": 20,
+          "scale": "23 in",
+          "nutWidth": 31.75,
+          "twelfthFretWidth": 38.1,
+          "strings": 4,
+          "stringSet": "Tenor 10–30 (CGDA)",
+          "note": "A tenor guitar, 14 frets clear of the body, usually tuned in fifths (CGDA). An owner measured the nut at 1 3/16″.",
+          "source": "Martin's spec as given by Guitar Center, with Martin's recommended tenor gauges"
+        },
+        {
           "id": 17,
           "name": "Martin Short (24.9\")",
           "frets": 20,
@@ -359,6 +403,18 @@
           "bridgeSpread": 52.4
         },
         {
+          "id": 125,
+          "name": "Rickenbacker 360/12",
+          "frets": 21,
+          "scale": "24.75 in",
+          "nutWidth": 41.4,
+          "radius": "10 in",
+          "strings": 12,
+          "stringSet": "12-string 10–47",
+          "note": "Some retailers list 24 frets; Rickenbacker give 21. Its headstock famously puts the octave string after the main one, but the board is the same.",
+          "source": "Rickenbacker Model 360/12 (rickenbacker.com); the strings are a typical 12-string set"
+        },
+        {
           "id": 112,
           "name": "Schecter Hellraiser C-1",
           "frets": 24,
@@ -410,6 +466,17 @@
           "headless": true
         },
         {
+          "id": 126,
+          "name": "Taylor 150e",
+          "frets": 20,
+          "scale": "25.5 in",
+          "nutWidth": "1.875 in",
+          "strings": 12,
+          "stringSet": "12-string 10–47",
+          "note": "One retailer's copy gives a 1 11/16″ nut against its own spec of 1 7/8″. Its radius isn't published; a listing for the 150ce gives 15″.",
+          "source": "Taylor's spec as given by retailers (Guitar Center, Long & McQuade); the strings are a typical 12-string set"
+        },
+        {
           "id": 79,
           "name": "Taylor 314ce",
           "frets": 20,
@@ -428,6 +495,16 @@
           "radius": "15 in",
           "nutSpread": 36.51,
           "bridgeSpread": 55.56
+        },
+        {
+          "id": 123,
+          "name": "Yamaha GL1 Guitalele",
+          "frets": 18,
+          "scale": 433,
+          "nutWidth": 48,
+          "stringSet": "Guitalele 26–43 (ADGCEA)",
+          "note": "A guitar pitched up a fourth, like a guitar capoed at the 5th fret. Retailers disagree on the frets (Adorama 17, Chorder 18) and Thomann give a 47.5 mm nut.",
+          "source": "Yamaha's spec (433 mm scale, 48 mm nut) as given by MusicRadar's review; strings are Aquila's 96C guitalele set"
         },
         {
           "id": 113,
