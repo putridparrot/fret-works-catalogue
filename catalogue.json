@@ -1,7 +1,7 @@
 {
   "format": "fret-works-catalogue",
   "version": 1,
-  "revision": 3,
+  "revision": 4,
   "families": [
     {
       "id": 1,
@@ -684,6 +684,15 @@
           "source": "Deering's spec as given by retailers"
         },
         {
+          "id": 102,
+          "name": "Deering Sierra",
+          "frets": 22,
+          "scale": "26.25 in",
+          "nutWidth": "1.25 in",
+          "shortStringFret": 5,
+          "source": "Deering Sierra (5-string)"
+        },
+        {
           "id": 37,
           "name": "Gibson (26 1/4\")",
           "frets": 22,
@@ -696,6 +705,25 @@
           "note": "Gibson nuts run from 1 1/8″ to 1 1/4″ (29–32 mm) by year; the Earl Scruggs Standard is 30.5 mm."
         },
         {
+          "id": 103,
+          "name": "Gold Tone CC-100R",
+          "frets": 22,
+          "scale": "26.1875 in",
+          "nutWidth": "1.1875 in",
+          "shortStringFret": 5,
+          "note": "The wide-neck CC-100RW has a 1 5/16″ (33.3 mm) nut.",
+          "source": "Gold Tone's Cripple Creek spec as given by retailers"
+        },
+        {
+          "id": 104,
+          "name": "Gold Tone IT-250 Irish Tenor",
+          "frets": 17,
+          "scale": "19.75 in",
+          "strings": 4,
+          "nutWidth": "1.125 in",
+          "source": "Gold Tone's spec as given by retailers (Guitar Center, Long & McQuade, Thomann)"
+        },
+        {
           "id": 38,
           "name": "Long Neck (32 1/4\")",
           "frets": 25,
@@ -706,6 +734,15 @@
           "bridgeSpread": 42.86,
           "shortStringFret": 8,
           "note": "Deering's Vega Long Neck has a 1 1/4″ nut; 1960s Vega Pete Seeger models are nearer 1 1/8″ (29 mm)."
+        },
+        {
+          "id": 105,
+          "name": "Recording King RK-R35 Madison",
+          "frets": 22,
+          "scale": "26.25 in",
+          "nutWidth": "1.25 in",
+          "shortStringFret": 5,
+          "source": "Recording King's spec as given by retailers"
         },
         {
           "id": 39,
@@ -813,6 +850,16 @@
       "name": "Dulcimer",
       "models": [
         {
+          "id": 106,
+          "name": "Blue Lion JRW (Jean Ritchie)",
+          "frets": 20,
+          "scale": "26.375 in",
+          "nutWidth": "1.375 in",
+          "pattern": "diatonicPlus",
+          "note": "20 frets in all, with the 6½ and 13½.",
+          "source": "Elderly Instruments' listing of a 2000 Blue Lion JRW"
+        },
+        {
           "id": 47,
           "name": "Long (28\")",
           "frets": 18,
@@ -827,6 +874,15 @@
           "scale": "30 in",
           "pattern": "diatonicPlus",
           "note": "Boards are usually the same width all the way, 1 1/4″–1 1/2″ (32–38 mm) by maker; this uses 1 3/8″ (35 mm)."
+        },
+        {
+          "id": 107,
+          "name": "McSpadden Ginger",
+          "frets": 18,
+          "scale": "23.25 in",
+          "pattern": "diatonicPlus",
+          "note": "16 frets plus the 6½ and 13½. A smaller dulcimer; the standard McSpadden is 28 1/2″.",
+          "source": "Used listings of McSpadden Gingers (Elderly, Jake Wildwood)"
         },
         {
           "id": 43,
